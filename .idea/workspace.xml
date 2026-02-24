@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="2cdba2e6-a16f-4849-84ce-51e99fef948c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/notifications-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/src/main/java/com/idat/notificationsservice/NotificationsServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/src/main/java/com/idat/notificationsservice/controller/NotificationController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/src/main/java/com/idat/notificationsservice/model/Notification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notifications-service/src/test/java/com/idat/notificationsservice/NotificationsServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/src/main/java/com/idat/tasksservice/TasksServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/src/main/java/com/idat/tasksservice/client/NotificationClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/src/main/java/com/idat/tasksservice/controller/TaskController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/src/main/java/com/idat/tasksservice/model/Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks-service/src/test/java/com/idat/tasksservice/TasksServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/src/main/java/com/idat/usersservice/UsersServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/src/main/java/com/idat/usersservice/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/src/main/java/com/idat/usersservice/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/users-service/src/test/java/com/idat/usersservice/UsersServiceApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/notifications-service" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="3A6ozrxeoIUkYpQ3CgmiS3NlPnW" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Victor/Programas/Pruebas de Intel Idea/EC-Microservicio",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2cdba2e6-a16f-4849-84ce-51e99fef948c" name="Changes" comment="" />
+      <created>1771922649408</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771922649408</updated>
+      <workItem from="1771922651257" duration="55000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
